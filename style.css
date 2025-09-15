@@ -1,0 +1,40 @@
+* {
+	margin: 0%;
+	padding: 0%;
+}
+
+body {
+    background-color: #a3b18a;
+}
+
+#header {
+    color: rgb(0, 0, 0);
+    background-color: #344e41;
+    padding: 50px;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#main {
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    margin: 5 auto;
+    border-radius: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#formula_button {
+    background-color: #344e41;
+    color: #ffffff;
+}
+
+#output {
+    padding: 20px;
+    margin: 0 auto;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    color: #ffffff;
+    background-color: #344e41;
+    border-radius: 5px;
+}
+
